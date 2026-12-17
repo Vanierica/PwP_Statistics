@@ -1,0 +1,36 @@
+{
+  "name": "pauper-with-purpose-statistics",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:php": "node scripts/build-php.js",
+    "test:php": "node scripts/check-php.js",
+    "offline": "node scripts/offline.js",
+    "start": "node server/index.js",
+    "test": "node --test",
+    "test:browser": "node scripts/browser-check.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "express": "^5.3.0",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "simpleheat": "^0.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
+  }
+}

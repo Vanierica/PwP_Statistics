@@ -1,0 +1,209 @@
+html:has(.upload-modal[open]) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+.upload-modal {
+  margin: auto;
+  width: min(530px, calc(100% - 28px));
+  max-height: calc(100dvh - 36px);
+  padding: clamp(18px, 5vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--panel);
+  box-shadow: 0 24px 96px #0009;
+  color: inherit;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+.upload-modal::backdrop {
+  background: rgb(5 3 12 / 78%);
+  backdrop-filter: blur(6px);
+}
+.upload-modal form {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+.upload-fields {
+  display: contents;
+}
+.upload-modal :is(h2, p) {
+  margin: 0;
+}
+.upload-modal .upload-heading,
+.upload-modal .upload-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.upload-modal .upload-heading {
+  justify-content: space-between;
+}
+.upload-modal .upload-heading button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  color: var(--muted);
+  border-radius: 50%;
+}
+.upload-modal .upload-heading button:hover {
+  background: var(--line);
+  color: inherit;
+}
+.upload-modal .textlink {
+  justify-self: start;
+}
+.upload-modal .upload-drop {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 4px;
+  padding: 22px 12px;
+  border-radius: 14px;
+  border: 1.5px dashed #bb98f682;
+  background: rgb(181 145 252 / 5%);
+}
+.upload-modal .upload-drop:is(:hover, .dragging) {
+  border-color: var(--accent);
+  background: rgb(181 145 252 / 12%);
+}
+.upload-modal .upload-drop > * {
+  pointer-events: none;
+}
+.upload-modal .upload-drop svg {
+  width: 30px;
+  height: 30px;
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+.upload-modal .upload-drop span {
+  font-size: 0.85rem;
+}
+.upload-modal .upload-summary {
+  display: grid;
+  gap: 3px;
+  padding: 14px 16px;
+  font-size: 0.88rem;
+  border-radius: 12px;
+  background: var(--bg);
+}
+.upload-modal .upload-summary strong {
+  font-size: 1.05rem;
+}
+.upload-modal .upload-key {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+.upload-modal .upload-key input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: inherit;
+}
+.upload-modal .upload-confirm {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+.upload-modal .upload-confirm input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin: 2px 0;
+  accent-color: var(--accent);
+}
+.upload-modal .upload-error {
+  color: #ffacc7;
+}
+.upload-modal .upload-actions {
+  justify-content: flex-end;
+  flex-wrap: wrap-reverse;
+  border-top: 1px solid var(--line);
+  margin-top: 4px;
+  padding-top: 20px;
+}
+.upload-modal button:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+@media (max-width: 660px), (max-height: 760px), (pointer: coarse) {
+  .upload-modal {
+    --inset: clamp(14px, 4vw, 24px);
+    width: min(530px, calc(100% - 20px));
+    max-width: none;
+    max-height: calc(var(--upload-height, 100dvh) - 20px);
+    top: var(--upload-top, 0px);
+    bottom: calc(100dvh - var(--upload-height, 100dvh) - var(--upload-top, 0px));
+    padding: 0;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+  .upload-modal form {
+    max-height: calc(var(--upload-height, 100dvh) - 22px);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: 0;
+  }
+  /* Let the title scroll away when a landscape keyboard leaves little space. */
+  .upload-modal[data-short] form {
+    overflow: auto;
+    grid-template-rows: auto auto auto;
+  }
+  .upload-modal[data-short] .upload-fields {
+    overflow: visible;
+  }
+  .upload-modal .upload-heading {
+    padding: 8px 8px 0 var(--inset);
+    gap: 6px;
+  }
+  .upload-modal h2 {
+    font-size: clamp(22px, 6vw, 28px);
+  }
+  .upload-modal .upload-heading button {
+    width: 44px;
+    height: 44px;
+  }
+  .upload-fields {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: max-content;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 8px var(--inset) 16px;
+    scroll-padding-block: 8px;
+    gap: 12px;
+  }
+  .upload-modal .upload-drop {
+    padding-block: 14px;
+  }
+  .upload-modal :is(.upload-confirm, .textlink) {
+    min-height: 44px;
+  }
+  .upload-modal .upload-confirm input {
+    width: 20px;
+    height: 20px;
+  }
+  .upload-modal .upload-actions {
+    margin: 0;
+    gap: 8px;
+    padding: 10px var(--inset);
+  }
+  .upload-modal .upload-actions button {
+    min-height: 44px;
+    padding-inline: clamp(8px, 3vw, 18px);
+    font-size: clamp(14px, 4vw, 15px);
+  }
+}
+@media (max-width: 430px) {
+  .upload-modal .upload-actions button {
+    flex-grow: 1;
+  }
+}

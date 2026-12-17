@@ -1,0 +1,21 @@
+{
+  "id": "mein-turnier",
+  "name": "Mein Turnier",
+  "date": "2027-07-10",
+  "location": "Essen",
+  "participants": 4,
+  "rounds": 3,
+  "rel": "Regular",
+  "matches": 6,
+  "games": 15,
+  "origins": [
+    { "city": "Essen", "country": "DE", "lat": 51.456, "lon": 7.011, "n": 3 },
+    { "city": "Bochum", "country": "DE", "lat": 51.48, "lon": 7.22, "n": 1 }
+  ],
+  "standings": [
+    { "name": "Name 1", "deck": "Elves", "wins": 3, "losses": 0, "draws": 0 },
+    { "name": "Name 2", "deck": "Mono-Blue Terror", "wins": 2, "losses": 1, "draws": 0 },
+    { "name": "Name 3", "deck": "Monster Tron", "wins": 1, "losses": 2, "draws": 0 },
+    { "name": "Name 4", "deck": "Elves", "wins": 0, "losses": 3, "draws": 0 }
+  ]
+}

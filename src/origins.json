@@ -1,0 +1,345 @@
+[
+  {
+    "city": "Aachen",
+    "n": 2,
+    "country": "DE",
+    "lat": 50.78,
+    "lon": 6.08
+  },
+  {
+    "city": "Arnhem",
+    "n": 2,
+    "country": "NL",
+    "lat": 51.98,
+    "lon": 5.91
+  },
+  {
+    "city": "Bad Dürkheim",
+    "n": 1,
+    "country": "DE",
+    "lat": 49.46,
+    "lon": 8.17
+  },
+  {
+    "city": "Bad Salzuflen",
+    "n": 2,
+    "country": "DE",
+    "lat": 52.09,
+    "lon": 8.74
+  },
+  {
+    "city": "Berlin",
+    "n": 3,
+    "country": "DE",
+    "lat": 52.52,
+    "lon": 13.41
+  },
+  {
+    "city": "Bielefeld",
+    "n": 6,
+    "country": "DE",
+    "lat": 52.03,
+    "lon": 8.53
+  },
+  {
+    "city": "Bochum",
+    "n": 6,
+    "country": "DE",
+    "lat": 51.48,
+    "lon": 7.22
+  },
+  {
+    "city": "Bottrop",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.52,
+    "lon": 6.93
+  },
+  {
+    "city": "Darmstadt",
+    "n": 1,
+    "country": "DE",
+    "lat": 49.87,
+    "lon": 8.65
+  },
+  {
+    "city": "Dortmund",
+    "n": 3,
+    "country": "DE",
+    "lat": 51.51,
+    "lon": 7.47
+  },
+  {
+    "city": "Duisburg",
+    "n": 4,
+    "country": "DE",
+    "lat": 51.43,
+    "lon": 6.77
+  },
+  {
+    "city": "Dülmen",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.83,
+    "lon": 7.28
+  },
+  {
+    "city": "Düsseldorf",
+    "n": 6,
+    "country": "DE",
+    "lat": 51.22,
+    "lon": 6.78
+  },
+  {
+    "city": "Essen",
+    "n": 29,
+    "country": "DE",
+    "lat": 51.46,
+    "lon": 7.01
+  },
+  {
+    "city": "Gelsenkirchen",
+    "n": 2,
+    "country": "DE",
+    "lat": 51.51,
+    "lon": 7.1
+  },
+  {
+    "city": "Germersheim",
+    "n": 6,
+    "country": "DE",
+    "lat": 49.21,
+    "lon": 8.37
+  },
+  {
+    "city": "Gescher",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.95,
+    "lon": 7.0
+  },
+  {
+    "city": "Gevelsberg",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.32,
+    "lon": 7.34
+  },
+  {
+    "city": "Gladbeck",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.57,
+    "lon": 6.99
+  },
+  {
+    "city": "Goch",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.68,
+    "lon": 6.16
+  },
+  {
+    "city": "Hagen",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.36,
+    "lon": 7.47
+  },
+  {
+    "city": "Haltern am See",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.74,
+    "lon": 7.18
+  },
+  {
+    "city": "Hattingen",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.4,
+    "lon": 7.19
+  },
+  {
+    "city": "Herne",
+    "n": 4,
+    "country": "DE",
+    "lat": 51.54,
+    "lon": 7.23
+  },
+  {
+    "city": "Hildesheim",
+    "n": 2,
+    "country": "DE",
+    "lat": 52.15,
+    "lon": 9.95
+  },
+  {
+    "city": "Iserlohn",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.38,
+    "lon": 7.7
+  },
+  {
+    "city": "Kassel",
+    "n": 2,
+    "country": "DE",
+    "lat": 51.32,
+    "lon": 9.5
+  },
+  {
+    "city": "Köln",
+    "n": 3,
+    "country": "DE",
+    "lat": 50.93,
+    "lon": 6.95
+  },
+  {
+    "city": "Krefeld",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.34,
+    "lon": 6.55
+  },
+  {
+    "city": "Leipzig",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.34,
+    "lon": 12.37
+  },
+  {
+    "city": "Lippstadt",
+    "n": 8,
+    "country": "DE",
+    "lat": 51.67,
+    "lon": 8.34
+  },
+  {
+    "city": "Ludwigshafen",
+    "n": 1,
+    "country": "DE",
+    "lat": 49.48,
+    "lon": 8.45
+  },
+  {
+    "city": "Marl",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.66,
+    "lon": 7.09
+  },
+  {
+    "city": "Mülheim an der Ruhr",
+    "n": 6,
+    "country": "DE",
+    "lat": 51.43,
+    "lon": 6.88
+  },
+  {
+    "city": "Münster",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.96,
+    "lon": 7.63
+  },
+  {
+    "city": "Neukirchen-Vluyn",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.45,
+    "lon": 6.55
+  },
+  {
+    "city": "Niederkassel",
+    "n": 1,
+    "country": "DE",
+    "lat": 50.82,
+    "lon": 7.04
+  },
+  {
+    "city": "Nijmegen",
+    "n": 1,
+    "country": "NL",
+    "lat": 51.84,
+    "lon": 5.85
+  },
+  {
+    "city": "Nürnberg",
+    "n": 2,
+    "country": "DE",
+    "lat": 49.45,
+    "lon": 11.08
+  },
+  {
+    "city": "Oberhausen",
+    "n": 2,
+    "country": "DE",
+    "lat": 51.48,
+    "lon": 6.86
+  },
+  {
+    "city": "Olfen",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.71,
+    "lon": 7.38
+  },
+  {
+    "city": "Paderborn",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.72,
+    "lon": 8.75
+  },
+  {
+    "city": "Recklinghausen",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.61,
+    "lon": 7.2
+  },
+  {
+    "city": "Rüthen",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.49,
+    "lon": 8.44
+  },
+  {
+    "city": "Schauenburg",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.29,
+    "lon": 9.34
+  },
+  {
+    "city": "Stolberg",
+    "n": 3,
+    "country": "DE",
+    "lat": 50.77,
+    "lon": 6.23
+  },
+  {
+    "city": "Unna",
+    "n": 2,
+    "country": "DE",
+    "lat": 51.54,
+    "lon": 7.69
+  },
+  {
+    "city": "Viersen",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.25,
+    "lon": 6.39
+  },
+  {
+    "city": "Wuppertal",
+    "n": 1,
+    "country": "DE",
+    "lat": 51.26,
+    "lon": 7.15
+  }
+]

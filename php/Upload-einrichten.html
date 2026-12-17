@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Uploads einrichten · Pauper with Purpose</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #0e0b16; color: #faf8ff; font: 16px/1.55 system-ui, sans-serif }
+    main { width: min(94%, 660px); margin: clamp(16px, 7vh, 60px) auto; background: #191523;
+      border: 1px solid #433552; padding: clamp(18px, 5vw, 40px); border-radius: 20px; overflow-wrap: anywhere }
+    header { color: #7de6d9; font-weight: 700; font-size: 13px; letter-spacing: .12em; text-transform: uppercase }
+    h1 { font: bold clamp(27px, 5vw, 38px)/1.15 Georgia, serif; margin: 10px 0 16px }
+    h2 { font-size: 18px; margin: 24px 0 6px }
+    p { margin: 0 0 14px; color: #d3ccdf }
+    button, input { padding: 12px; font-size: 16px; border-radius: 9px; border: 1px solid #695482 }
+    input { min-width: 0; width: 100%; color: #fff; background: #100c19; font-family: monospace }
+    button { cursor: pointer; color: #191523; background: #c9aaff; font-weight: bold }
+    button:disabled { opacity: .55; cursor: default }
+    button:hover:enabled { background: #decaff }
+    code { color: #fda4d4; font-size: 1em }
+    .row { display: flex; gap: 8px; flex-wrap: wrap }
+    .row input { flex: 1 1 350px }
+    .row button { background: #34284a; color: #eee5ff }
+    .row button:hover:enabled { background: #44375c }
+    #status { font-size: 14px; margin-top: 6px; color: #7de6d9 }
+    footer { border-top: 1px solid #433552; margin-top: 28px; padding-top: 16px; font-size: 14px; color: #c8bddb }
+  </style>
+</head>
+<body>
+  <main>
+    <header>Pauper with Purpose</header>
+    <h1>Uploads einrichten</h1>
+    <p>Diese Datei bleibt auf deinem Computer. Bei jedem Öffnen entsteht ein neuer Schlüssel. Der bisherige Schlüssel gilt, bis du die Datei auf dem Server ersetzt.</p>
+    <h2><label for="key">1. Schlüssel sicher aufbewahren</label></h2>
+    <p>Speichere ihn jetzt in deinem Passwortmanager. Du brauchst ihn später bei jedem Turnier-Upload.</p>
+    <div class="row">
+      <input id="key" readonly autocomplete="off" spellcheck="false">
+      <button id="copy" disabled>Kopieren</button>
+    </div>
+    <p id="status" role="status">Bitte öffne diese Datei lokal in einem aktuellen Browser mit JavaScript.</p>
+    <h2>2. Prüfdatei herunterladen</h2>
+    <p>Die Datei <code>schluessel.php</code> enthält nur den Prüfwert. Lege sie neben <code>api.php</code> im entpackten Webserver-Paket ab. Überprüfe den Dateinamen nach dem Download.</p>
+    <button id="download" disabled>schluessel.php herunterladen</button>
+    <h2>3. Dateien der Subdomain hochladen</h2>
+    <p>Übertrage den Inhalt des Webserver-Pakets einschließlich <code>schluessel.php</code> direkt ins Zielverzeichnis von <strong>statistics.pauperwithpurpose.de</strong>. Dort muss <code>index.html</code> direkt liegen. Öffne die Subdomain über HTTPS und wähle „Daten hochladen“.</p>
+    <footer>Um Uploads zu deaktivieren, entferne <code>schluessel.php</code> vom Server. Bereits veröffentlichte Turniere bleiben erhalten.</footer>
+  </main>
+  <script>
+    const field = document.getElementById('key')
+    const copy = document.getElementById('copy')
+    const download = document.getElementById('download')
+    const notice = document.getElementById('status')
+    async function prepare() {
+      if (location.protocol !== 'file:' && location.hostname !== '127.0.0.1') throw new Error()
+      const key = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(24))))
+        .replaceAll('+', '-').replaceAll('/', '_')
+      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key))
+      const hex = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, '0')).join('')
+      field.value = key
+      notice.textContent = 'Der Schlüssel wurde lokal erzeugt. Er wird hier nicht gespeichert.'
+      copy.disabled = download.disabled = false
+      copy.onclick = async () => {
+        field.select()
+        try {
+          await navigator.clipboard.writeText(key)
+          notice.textContent = 'Schlüssel kopiert. Bitte jetzt im Passwortmanager speichern.'
+        } catch {
+          notice.textContent = 'Der Schlüssel ist markiert. Kopiere ihn mit Strg+C oder ⌘+C.'
+        }
+      }
+      download.onclick = () => {
+        const link = document.createElement('a')
+        const file = new Blob(['<?php exit; // ' + hex + '\n'], {type: 'application/octet-stream'})
+        link.download = 'schluessel.php'
+        link.href = URL.createObjectURL(file)
+        link.click()
+        setTimeout(() => URL.revokeObjectURL(link.href), 5000)
+      }
+    }
+    prepare().catch(() => {
+      notice.textContent = 'Entpacke das ZIP und öffne Upload-einrichten.html per Doppelklick auf deinem Computer in einem aktuellen Browser.'
+    })
+  </script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+Pauper with Purpose – https://statistics.pauperwithpurpose.de/
+
+Du brauchst PHP 8.2 oder neuer, HTTPS und für Uploads einen dauerhaft
+beschreibbaren Ordner. Es ist keine Datenbank oder Installation über die
+Kommandozeile nötig. Das Paket enthält beide bisherigen Turniere.
+
+SO GEHT DIE SEITE ONLINE
+
+1. Öffne im Hosting-Menü die Einstellungen für statistics.pauperwithpurpose.de.
+   Prüfe, welches Zielverzeichnis (Document Root) dieser Subdomain zugeordnet ist.
+   Es sollte ein eigenes Verzeichnis sein, damit die Hauptseite unverändert
+   bleibt. Aktiviere PHP und ein gültiges HTTPS-Zertifikat für die Subdomain.
+   Sichere vorhandene Dateien vor dem Hochladen.
+
+   Entpacke „PwP-Subdomain-Webserver.zip“ auf deinem Computer. Die Datei
+   „index.html“ liegt direkt neben „api.php“. Die Dateien aus dem zweiten
+   ZIP „PwP-Subdomain-Einrichtung.zip“ bleiben auf deinem Computer.
+
+2. Wenn du später über die Seite Turniere hochladen möchtest, öffne
+   „Upload-einrichten.html“ per Doppelklick auf deinem Computer. Speichere den
+   angezeigten Schlüssel direkt im Passwortmanager. Lade im selben Fenster
+   „schluessel.php“ herunter und lege die Datei neben „api.php“ ab.
+   Der Name muss genau stimmen. Achte auf Zusätze wie „(1)“
+   oder „.txt“. Bei jedem erneuten Öffnen entsteht ein anderes Schlüsselpaar.
+   Ohne „schluessel.php“ bleibt die Seite im Lesemodus. Wenn du bereits
+   einen Schlüssel eingerichtet hast, nutze deine bisherige Prüfdatei.
+
+3. Übertrage den entpackten Inhalt des Webserver-Pakets per SFTP oder über
+   die Dateiverwaltung des Hosters direkt ins Zielverzeichnis der Subdomain.
+   Lege darin keinen zusätzlichen Ordner „statistik“ an.
+
+   Zielverzeichnis von statistics.pauperwithpurpose.de/
+     index.html
+     assets/       (alle Dateien aus dem ZIP)
+     api.php
+     validate.php
+     archiv/       (inklusive der enthaltenen index.html)
+     schluessel.php  (optional, für Uploads)
+
+   Die ZIP-Datei, diese Anleitung, die lokale Einrichtungsseite, Rohdaten,
+   Backups und der geheime Schlüssel bleiben auf deinem Computer.
+   Der Prüfwert in „schluessel.php“ darf auf den Server.
+
+4. Öffne https://statistics.pauperwithpurpose.de/
+   Falls „Daten hochladen“ fehlt, prüfe HTTPS und die Prüfdatei. Prüfe bei
+   einer Fehlermeldung unter https://statistics.pauperwithpurpose.de/api.php,
+   ob der Server JSON anzeigt. „enabled“ sollte mit Prüfdatei true sein.
+   Falls PHP-Quelltext erscheint oder die PHP-Datei heruntergeladen wird,
+   deaktiviere die Veröffentlichung vorerst und aktiviere PHP beim Hoster.
+   Für Uploads muss PHP Dateien in „archiv/“ anlegen und umbenennen
+   dürfen. Bei Problemen die Rechte beim Hoster prüfen lassen. Gib nicht
+   pauschal allen Benutzern Schreibrechte.
+
+TURNIERDATEN
+
+Unter „Daten hochladen“ gibt es eine JSON-Vorlage. Für Änderungen an einem
+bestehenden Turnier lade dessen Turnierdaten über das Downloadsymbol auf
+der Detailseite herunter. Ändere die Kopie, behalte die ID bei und lade
+sie wieder hoch. Das Ersetzen tauscht den gesamten Datensatz aus.
+Der Upload-Schlüssel schützt nur das Schreiben. Alle gespeicherten
+Turnierdaten sind öffentlich abrufbar. Verwende nur freigegebene Angaben.
+Hochgeladene Turniere aus einer alten Offline-Datei müssen zuerst aus
+dieser Datei als JSON exportiert und separat hochgeladen werden.
+
+UPDATES UND SICHERUNG
+
+Die beiden eingebauten Turniere sind im Paket enthalten. Ergänzungen und
+Änderungen speichert PHP ab dem ersten Upload in „archiv/turniere.json“.
+Sichere diese Datei regelmäßig außerhalb des Webverzeichnisses. Bewahre
+„schluessel.php“ und den passenden Schlüssel ebenfalls sicher auf.
+
+Bei einem Update zuerst sichern. Dann nur index.html, assets/, api.php und
+validate.php aus dem neuen Paket aktualisieren. Vorhandenes archiv/ und
+schluessel.php erhalten. Keine Synchronisation mit Löschung verwenden.
+Bei Schlüsselverlust wiederhole Schritt 2 und ersetze schluessel.php auf
+dem Server. Zum Sperren weiterer Uploads entferne nur schluessel.php.

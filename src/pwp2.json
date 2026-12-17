@@ -1,0 +1,20 @@
+{
+  "id": "pauper-with-purpose-2",
+  "name": "Pauper with Purpose 2",
+  "date": "2027-02-02",
+  "donationPlan": [
+    {
+      "recipient": "Julius-Leber-Haus",
+      "purpose": "Kinder- und Jugendarbeit",
+      "allocation": "3 € pro Ticket",
+      "website": "https://www.awo-essen.de/kinder-eltern/einrichtungen-buergerhaeuser/julius-leber-haus",
+      "logo": "/awo-essen.svg"
+    },
+    {
+      "recipient": "FairSorger Essen e. V.",
+      "allocation": "Restlicher Reinerlös",
+      "website": "https://www.fairsorger-essen.de/",
+      "logo": "/fairsorger.svg"
+    }
+  ]
+}

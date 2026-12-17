@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="674 20 326 160">
+  <title>AWO Essen seit 1920</title>
+  <path fill="#e30014" d="M762 173C735 162 682 122 681.4 75C681.2 47 698.5 28 720 28C735 28 747.6 33 756.3 47C766 34 779.2 27.1 794 27.1C818.8 27.1 832.5 46.5 830.4 69L813.2 77C819.4 57.8 810.7 41.5 793 41.5C777 41.5 765 52 757 69.8H754.8C748.1 52.3 735.3 41.8 719.4 41.8C707 41.8 696.3 56 696.3 74.4C696.3 117.6 748.5 146 762 173Z"/>
+  <g fill="#191613" fill-rule="evenodd">
+    <path d="M734 130L756 76H770.1L771.1 130H758.4L759 122.2H749.4L746.8 130ZM753.2 111H759.6L761.2 92.4Z"/>
+    <path d="M767.7 76H780.7L777.6 105.5L789.9 76H799.8L797.7 105.8L809.4 76H823.1L799.1 130H786.5L788.5 103.5L777.5 130H765.6Z"/>
+    <path d="M824.1 111.3C824.1 89.9 834.5 75.1 849.4 75.1C859.2 75.1 864.8 82.4 864.8 94.2C864.8 115.1 855.2 130.7 840.2 130.7C830.2 130.7 824.1 124.3 824.1 111.3ZM837.6 109.9C837.6 114.2 838.8 116.7 841.9 116.7C847.4 116.7 851.1 103.2 851.1 95.8C851.1 92.2 850.4 89.4 847.2 89.4C841.6 89.4 837.6 102.2 837.6 109.9Z"/>
+    <g font-family="DejaVu Sans, Arial, sans-serif" font-weight="900" font-style="italic" stroke="#191613" stroke-linejoin="round">
+      <text x="872" y="105" textLength="119" lengthAdjust="spacingAndGlyphs" font-size="39" stroke-width="2.1" letter-spacing="3">ESSEN</text>
+      <text x="870" y="131" textLength="121" lengthAdjust="spacingAndGlyphs" font-size="26" stroke-width="1.7">seit 1920</text>
+      <text x="755" y="149.5" textLength="236" lengthAdjust="spacingAndGlyphs" font-size="17" stroke-width=".75">mit HERZ für die MENSCHEN</text>
+    </g>
+  </g>
+</svg>

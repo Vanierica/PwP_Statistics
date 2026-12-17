@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 170 170">
+  <title>FairSorger Essen e.V.</title>
+  <defs>
+    <radialGradient id="sky">
+      <stop stop-color="#f8faff"/>
+      <stop offset=".46" stop-color="#c5ceff"/>
+      <stop offset=".79" stop-color="#6871d5"/>
+      <stop offset="1" stop-color="#383fc1"/>
+    </radialGradient>
+    <path id="hand" stroke="white" stroke-width="1.45" stroke-linejoin="round" fill="#121fab"
+      d="M132 27C142 26 151 35 151 45Q151 54 142 60L124 71Q120 74 117 71Q114 68 118 65L122 61.5H92C87 61.5 87 54 92 54H120H98C93 54 93 46 98 46H120H95C90 46 90 38 95 38H118H102C97 38 97 30.5 102 30.5Z"/>
+    <clipPath id="overlap"><rect x="0" y="64" width="38" height="35"/></clipPath>
+  </defs>
+  <rect fill="url(#sky)" width="170" height="170"/>
+  <path fill="white" d="M56 34L129 43L133 88L92 125L49 105L35 73Z"/>
+  <use xlink:href="#hand"/>
+  <use xlink:href="#hand" transform="translate(4 -4) rotate(72 85 82) translate(15 7) scale(.87 .86)"/>
+  <use xlink:href="#hand" transform="translate(-4 1) rotate(144 85 82)"/>
+  <use xlink:href="#hand" transform="translate(2 1) rotate(216 85 82)"/>
+  <use xlink:href="#hand" transform="translate(-1 2) rotate(288 85 82) translate(8 5) scale(.95 .93)"/>
+  <g fill="none" stroke-width="7" stroke="white" stroke-linecap="round">
+    <path id="ring" d="M103 18C70 9 25 31 25 80C25 119 56 144 87 144C122 144 150 116 150 82C150 45 116 16 70 22"/>
+    <use xlink:href="#ring" stroke-width="4.3" stroke="#dfa627"/>
+    <path d="M70 22C92 19 111.3 24 125.5 34" stroke-width="6.8"/>
+    <path d="M70 22C92 19 111.3 24 125.5 34L128 36" stroke="#dfa627" stroke-width="4.3"/>
+  </g>
+  <g clip-path="url(#overlap)"><use xlink:href="#hand" transform="translate(2 1) rotate(216 85 82)"/></g>
+  <g font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#121680">
+    <text x="82.5" y="81" font-size="11">FairSorger</text>
+    <text x="85" y="91" font-size="9.5">Essen e.V.</text>
+  </g>
+</svg>
