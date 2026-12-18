@@ -1,6 +1,6 @@
 # Pauper with Purpose · Turnierarchiv
 
-Das Archiv zeigt die Turniere standardmäßig in chronologischer Reihenfolge, beginnend mit **Pauper with Purpose 1** vom 25.10.2026 in Essen. Es folgt die Vorschau auf **Pauper with Purpose 2** am 02.02.2027 mit der Herkunftskarte für 132 Teilnehmende aus 49 Orten und zwei Ländern. Neue Turniere ordnet die Seite anhand des Turnierdatums ein.
+Das Archiv zeigt die Turniere standardmäßig in chronologischer Reihenfolge, beginnend mit **Pauper with Purpose 1** vom 25.10.2026 in Essen. Es folgt die Vorschau auf **Pauper with Purpose 2** am 06.02.2027 mit der Herkunftskarte für 132 Teilnehmende aus 49 Orten und zwei Ländern. Neue Turniere ordnet die Seite anhand des Turnierdatums ein.
 
 Beim ersten Turnier gingen **1.043 € an [Raum 58 Essen](https://www.raum-58.de/home)**. Das Logo in `src/assets/raum-58.svg` ist eine Vektornachzeichnung der bereitgestellten Vorlage. Die Startseite und die Spendenübersicht summieren die Spenden aller Turniere unabhängig von der aktuellen Suche. Beim Ersetzen eines Turniers zählt der neueste Betrag für diese ID.
 
